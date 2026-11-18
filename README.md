@@ -4,21 +4,21 @@
 
 ## 📌 Table of Contents.   
 
-    📖 About The Project
+📖 About The Project
 
-    🏛️ System Architecture & Structure
+🏛️ System Architecture & Structure
 
-    ✨ Core Features & Modules
+✨ Core Features & Modules
 
-    📂 Project Directory & Files Breakdown
+📂 Project Directory & Files Breakdown
 
-    🛠️ Technical Stack & Libraries
+🛠️ Technical Stack & Libraries
 
-    🚀 Getting Started & Execution
+🚀 Getting Started & Execution
     
-    👤 Author
+👤 Author
 
-    🙏 Acknowledgments
+🙏 Acknowledgments
 
  # 📖 About The Project
 
